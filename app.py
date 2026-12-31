@@ -10,7 +10,8 @@ st.set_page_config(
 st.title("🤖 Conversational AI Chatbot")
 st.caption("Powered by Groq AI")
 # Sidebar
-with st.sidebar:     if st.button("➕ New Chat", use_container_width=True):
+with st.sidebar:     
+    if st.button("➕ New Chat", use_container_width=True):
         st.session_state.messages = []
         st.rerun()
     st.title("🤖 ChatGPT-like clone")
