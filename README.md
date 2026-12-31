@@ -1,5 +1,5 @@
 
-# Conversational AI Chatbot
+# ChatGPT-like clone
 
 ## Project Description
 A conversational AI chatbot built using Python and Streamlit.
