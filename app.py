@@ -7,7 +7,7 @@ st.set_page_config(
     page_icon="🤖"
 )
 
-st.title("🤖 Conversational AI Chatbot")
+st.title("🤖 ChatGPT-like clone")
 st.caption("Powered by Groq AI")
 # Sidebar
 with st.sidebar:     
