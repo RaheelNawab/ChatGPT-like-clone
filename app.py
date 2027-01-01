@@ -7,14 +7,14 @@ st.set_page_config(
     page_icon="🤖"
 )
 
-st.title("🤖 ChatGPT-like clone")
+st.title("🤖 Doom AI")
 st.caption("Powered by Groq AI")
 # Sidebar
 with st.sidebar:     
     if st.button("➕ New Chat", use_container_width=True):
         st.session_state.messages = []
         st.rerun()
-    st.title("🤖 ChatGPT-like clone")
+    st.title("🤖 Doom AI")
     st.write("Welcome to your personal AI assistant!")
 
     st.divider()
@@ -28,7 +28,8 @@ with st.sidebar:
     st.divider()
     st.write("Developed as a Conversational AI project.")
     st.divider()
-st.caption("Created by Mohd Abdul Raheel Nawab | CSE | 160524733129 | 2024-2028")
+    st.caption("Created by Mohd Abdul Raheel Nawab | CSE | 160524733129 | 2024-2028")
+
 client = OpenAI(
     api_key=st.secrets["GROQ_API_KEY"],
     base_url="https://api.groq.com/openai/v1"
